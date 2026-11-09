@@ -28,7 +28,7 @@ jobs:
       contents: read
     steps:
       - name: Checkout
-      # https://github.com/marketplace/actions/checkout
+        # https://github.com/marketplace/actions/checkout
         uses: actions/checkout@v7
       - name: Install uv
         # https://github.com/astral-sh/setup-uv
