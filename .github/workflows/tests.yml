@@ -28,7 +28,7 @@ jobs:
         # https://github.com/astral-sh/setup-uv
         uses: astral-sh/setup-uv@v10.3.3
         with:
-          version: "0.13.7"
+          version: "0.13.9"
           python-version: ${{ matrix.python-version }}
           enable-cache: true
 
