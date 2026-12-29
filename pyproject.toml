@@ -14,10 +14,12 @@ classifiers = [
     "Private :: Do not Upload",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
+    # https://devguide.python.org/versions/
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: 3",
     "Topic :: Utilities",
     "Typing :: Stubs Only",
@@ -51,7 +53,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 # Single file, for example ./userdetect.py
