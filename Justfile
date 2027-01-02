@@ -6,6 +6,7 @@ test:
 	uv run --isolated --python=3.12 pytest -m "not (slow or gui)"
 	uv run --isolated --python=3.13 pytest -m "not (slow or gui)"
 	uv run --isolated --python=3.14 pytest -m "not (slow or gui)"
+	uv run --isolated --python=3.14 pytest -m "not (slow or gui)"
 
 # Execute the quick tests
 test_quick:
